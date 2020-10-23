@@ -8,15 +8,15 @@ Multithreading is the use of different kinds of threads and processes to execute
 
 The idea of multithreading was designed to allow large tasks to be broken down into segments allowing for easy processing of program executions. User threads allow for applications to use threads within their programs while kernel threads are supported within the OS and allow simultaneous completion of tasks. 
 
-### ##     What is the project about
+### What is the project about
 
 This project is about multithreading within operating systems and how it is used.
 
-### ##     Motivation
+### Motivation
 
 To better understand the process and its benefits.
 
-### ##     Problem Statement
+### Problem Statement
 
 How is multithreading used within operating systems today?
 
