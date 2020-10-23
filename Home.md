@@ -1,4 +1,5 @@
 # Multi-Threading in Operating Systems 
+![](https://www.studytonight.com/operating-system/images/single-and-multithreaded-process.png)
 
 ## Abstract
 
